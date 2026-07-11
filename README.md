@@ -161,9 +161,9 @@ https://github.com/Ahmed-AbdElMoneam/bayzat-users
 
 # 📊 GitHub Stats
 
-![Ahmed's GitHub stats](https://github-readme-stats.vercel.app/api?username=Ahmed-AbdElMoneam&show_icons=true&theme=github_dark)
+[![Ahmed's GitHub stats](https://github-stats-extended.vercel.app/api?username=Ahmed-AbdElMoneam)](https://github.com/stats-organization/github-stats-extended)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Ahmed-AbdElMoneam&layout=compact&theme=github_dark)
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=Ahmed-AbdElMoneam&langs_count=4)
 
 ---
 
