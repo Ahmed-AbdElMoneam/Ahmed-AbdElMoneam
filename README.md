@@ -2,7 +2,7 @@
 
 ### Senior Frontend Engineer | React.js • Next.js • TypeScript
 
-I'm a Frontend Engineer from Egypt with **3+ years of professional experience** building scalable, responsive, and high-performance web applications.
+I'm a Frontend Engineer from Egypt with **4+ years of professional experience** building scalable, responsive, and high-performance web applications.
 
 I specialize in **React.js, Next.js, TypeScript, and modern frontend architecture**, with experience developing enterprise dashboards, CMS-driven websites, customer-facing platforms, and reusable UI systems.
 
@@ -14,7 +14,7 @@ I'm passionate about writing clean, maintainable code, improving web performance
 
 - 💼 Senior Frontend Web Developer at **Acute Business**
 - 🌍 Based in Cairo, Egypt
-- 💻 3+ years building production React & Next.js applications
+- 💻 4+ years building production React & Next.js applications
 - 🚀 Experienced with enterprise dashboards, ERP systems, LMS platforms, and CMS solutions
 - ⚡ Interested in Performance Optimization, SEO, Frontend Architecture, and Developer Experience
 - 📚 Always learning new technologies and frontend best practices
@@ -96,7 +96,7 @@ Enterprise company website with integrated CMS.
 - Responsive Design
 - Vercel Deployment
 
-🔗 Demo: https://ftco.vercel.app/
+🔗 Demo: https://www.ftco.sa.com/
 
 ---
 
@@ -114,6 +114,8 @@ Learning Management System dashboard.
 - MongoDB
 - RBAC
 - API Routes
+
+🔗 Demo: https://elearn.tipyaanacademy.com/
 
 ---
 
